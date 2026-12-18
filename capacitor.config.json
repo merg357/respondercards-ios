@@ -1,0 +1,6 @@
+{
+  "appId": "com.mergifystudios.respondercards",
+  "appName": "1st Responder Cards",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
